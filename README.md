@@ -1,6 +1,6 @@
 I enjoy working with open-source lab projects to learn new things or help around my home, mostly relating to media service optimization, photo library management. Lately, I have also been tinkering with some WordPress plugins that I hope others will find useful.
 
-Most of my free time is utilized to ride motorcycles, scuba dive, and spend time with the family; check out [www.oconnoradv.com](https://www.oconnoradv.com) for photos on these topics.
+I spend most of my free time riding motorcycles, scuba diving, and spending time with my family; check out [www.oconnoradv.com](https://www.oconnoradv.com) for photos on these topics.
 
 ### SCUBA
 * **PADI Dive Master** - since 2017 - actively helping teach classes in Edmonds, WA, USA
@@ -18,7 +18,7 @@ Most of my free time is utilized to ride motorcycles, scuba dive, and spend time
 
 ### Emby TuneIn Plugin
 <p align="left">
-  <a href="https://github.com/oconnoradv/EmbyTuneIn/tree/oconnadv-music-refresh-resilience"><img src="https://github.com/oconnoradv/EmbyTuneIn/blob/oconnoradv-tunein-refresh-improvements/MediaBrowser.Plugins.TuneIn/Images/tunein-panel.png" width=30%></a>
+  <a href="[https://github.com/oconnoradv/EmbyTuneIn/tree/oconnadv-music-refresh-resilience](https://github.com/oconnoradv/EmbyTuneIn/tree/oconnoradv-tunein-refresh-improvements)"><img src="https://github.com/oconnoradv/EmbyTuneIn/blob/oconnoradv-tunein-refresh-improvements/MediaBrowser.Plugins.TuneIn/Images/tunein-panel.png" width=30%></a>
 </p>
 EmbyTuneIn adds an internet radio audio channel, powered by TuneIn, to Emby with administrator-configured browsing, scheduled category refreshes, station counts and live playback. I enhanced the plugin to provide a highly configurable administrative control panel that lets users refresh individual audio categories, optimizes refresh speeds, closes some security risks, and eliminates many nuanced issues such as pre-roll/mid-roll audio drops when adverts transition on TuneIn Free accounts. Special thanks to Sibasiach, a fellow TuneIn fan from Switzerland, for feature recommendations and helping test many platforms and scenarios.
   
