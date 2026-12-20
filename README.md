@@ -16,6 +16,12 @@ I spend most of my free time riding motorcycles, scuba diving, and spending time
 
 # Projects
 
+### Emby Immich Plugin
+<p align="left">
+  <a href="https://github.com/oconnoradv/EmbyImmich"><img src="https://github.com/oconnoradv/EmbyImmich/blob/main/docs/images/EmbyImmichHeader.svg" width=30%></p>
+</p>
+My EmbyImmich plugin lets an Emby administrator configure a streaming repository, an exported repository, or both from an existing Immich library. The repositories can be comprised of one or more Immich Albums. The plugin lets you schedule periodic refreshes and provides robust troubleshooting and error handling. As with my other plugins, users can submit issues directly to my GitHub repository via the administrative control panel rather than manually submitting them via GitHub. This plugin is NOT a replacement for Immich client applications; it is an additional method to expose read-only albums via Emby without giving anyone direct access to your Immich server.
+
 ### Emby TuneIn Plugin
 <p align="left">
   <a href="https://github.com/oconnoradv/EmbyTuneIn/tree/oconnoradv-tunein-refresh-improvements"><img src="https://github.com/oconnoradv/EmbyTuneIn/blob/oconnoradv-tunein-scoped-refresh/MediaBrowser.Plugins.TuneIn/Images/tunein-panel.png" width=30%></a>
