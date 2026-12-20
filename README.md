@@ -24,7 +24,7 @@ My EmbyImmich plugin lets an Emby administrator configure a streaming repository
 
 ### Emby TuneIn Plugin
 <p align="left">
-  <a href="https://github.com/oconnoradv/EmbyTuneIn/tree/oconnoradv-tunein-refresh-improvements"><img src="https://github.com/oconnoradv/EmbyTuneIn/blob/oconnoradv-tunein-scoped-refresh/MediaBrowser.Plugins.TuneIn/Images/tunein-panel.png" width=30%></a>
+  <a href="https://github.com/oconnoradv/EmbyTuneIn"><img src="https://github.com/oconnoradv/EmbyTuneIn/blob/oconnoradv-tunein-scoped-refresh/MediaBrowser.Plugins.TuneIn/Images/tunein-panel.png" width=30%></a>
 </p>
 EmbyTuneIn adds an internet radio audio channel, powered by TuneIn, to Emby. I am enhancing the plugin with a highly configurable administrative control panel that lets users refresh individual audio categories, optimizes refresh speeds, closes some security risks, and eliminates nuanced issues such as pre-roll/mid-roll audio drops when adverts transition on TuneIn Free accounts. I also added custom library navigational artwork that users can customize using my EmbyTuneIn Art Pack Generator (see its' description below). Special thanks to Sibasiach, a fellow TuneIn fan from Switzerland, for feature recommendations and helping test many platforms and scenarios.
   
