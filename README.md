@@ -36,7 +36,7 @@ A WordPress plugin to manage high-quality scavenger-hunt style rallies supportin
 
 I welcome contributors to improve the plugin.
 
-### EmbyTuneIn Music Genre Art Pack Creator
+### EmbyTuneIn Art Pack Creator
 <p align="left">
   <a href="https://github.com/oconnoradv/EmbyTuneInArt"><img src="https://github.com/oconnoradv/EmbyTuneInArt/blob/main/docs/embytuneinart-banner.png" width=30%></a>
 </p>
