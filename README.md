@@ -30,7 +30,7 @@ EmbyTuneIn adds an internet radio audio channel, powered by TuneIn, to Emby. I a
   
 ### RallyQuest Engine
 <p align="left">
-  <a href="https://github.com/oconnoradv/RallyQuestEngine"><img src="https://github.com/oconnoradv/RallyQuestEngine/raw/main/docs/rqe-header.svg" alt="A Competitive Scavenger Hunt Rally Management Engine for Motorcyclists, Bicyclists, Geocacher, or Horseback participants" width="30%"></a>
+  <a href="https://github.com/oconnoradv/RallyQuestEngine"><img src="https://github.com/oconnoradv/RallyQuestEngine/raw/main/rally-quest-engine/assets/rqe-header.svg" alt="A Competitive Scavenger Hunt Rally Management Engine for Motorcyclists, Bicyclists, Geocacher, or Horseback participants" width="30%"></a>
 </p>
 A WordPress plugin to manage high-quality scavenger-hunt style rallies supporting Motorcyclists, Bicyclists, Geocacher, or Horseback riders. The plugin includes administrator assignments, equipment catalog, participant records, event configuration, event enrollment, and near-real-time scoreboard. Requires WordPress 6.2+, PHP 7.4+, and MySQL 8.0+ or MariaDB 10.6+ with InnoDB. Licensed under the GNU General Public License v3 or later (see [LICENSE](LICENSE)).
 
@@ -44,7 +44,7 @@ I needed a bunch of images for Emby to utilize for the various Music genres that
 
 ### Gallery for SpotwWalla (a.k.a. SpotwallaGallery)
 <p align="left">
-  <a href="https://github.com/oconnoradv/SpotwallaGallary/tree/main"><img src="https://github.com/oconnoradv/SpotwallaGallary/blob/main/.wordpress-org/banner-772x250.jpg" alt="Gallery for Spotwalla" width="30%"></a>
+  <a href="https://github.com/oconnoradv/SpotwallaGallary/tree/main"><img src="https://github.com/oconnoradv/SpotwallaGallary/raw/main/.wordpress-org/banner-animated.svg" alt="Gallery for Spotwalla" width="30%"></a>
 </p>
 
 I wanted an easier way to display my motorcycle GPS tracks on my website, so I vibe-coded a WordPress plugin called '[SpotwallaGallery](https://github.com/oconnoradv/SpotwallaGallary)' that lets you link to Spotwalla Trips, Tracks, and Retrospectives and embed them on any other WordPress page as an object ID. You can also bundle them into a Gallery of similar rides.
