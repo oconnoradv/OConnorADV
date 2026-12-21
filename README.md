@@ -1,8 +1,8 @@
 # Brian O'Connor
 
-Building open-source WordPress and Emby plugins for media libraries, photo management, and rally events is one of my hobbies. With help from GitHub Copilot, I enjoy turning ideas from my home lab and personal interests into tools that other people can use.
+One of my many hobbies is building open-source WordPress and Emby plugins for media libraries, photo management, and rally events. With help from GitHub Copilot, I enjoy turning ideas from my home lab and personal interests into tools others can use. I welcome contributions to my projects.
 
-Away from the keyboard, I ride motorcycles, teach scuba diving, and spend time with my family. Visit [OConnorADV.com](https://www.oconnoradv.com) for photos and stories from those adventures.
+Away from the keyboard, I ride motorcycles, teach scuba diving, and spend time with my family doing normal family things, building [Halloween and Christmas](https://www.youtube.com/@OConnorADV) light shows. Visit [OConnorADV.com](https://www.oconnoradv.com) for photos and stories from those adventures.
 
 ## Featured projects
 
@@ -43,7 +43,6 @@ RallyQuest Engine is a WordPress plugin for scavenger-hunt style rallies for mot
 **Requirements:** WordPress 6.2+, PHP 7.4+, and MySQL 8.0+ or MariaDB 10.6+ with InnoDB  
 **License:** GNU General Public License v3 or later
 
-Contributions are welcome.
 
 <br clear="right">
 
@@ -63,10 +62,11 @@ SpotwallaGallery makes it easier to display Spotwalla GPS tracks on a WordPress 
 
 <br clear="right">
 
-## Outside the code
+## Outside in the Wild
 
 For photos and stories from these interests, visit [OConnorADV.com](https://www.oconnoradv.com).
 
 - **Scuba diving:** [PADI](https://www.padi.com/us/en) Dive Master since 2017 and [SDI](https://www.tdisdi.com/sdi/) Dive Master since 2020. I currently help teach PADI classes in Edmonds, Washington.
 - **Motorcycling:** I ride a 2015 BMW R1200GS with more than 100,000 miles. I modify and install its auxiliary lighting, GPS and CarPlay navigation, thermal imaging, hydration, and auxiliary fuel systems myself.
-- **Rallying:** I participate in long-distance motorcycle rallies including [Grand Coddiwomple](https://bmwmoa.org/ride-inspired/grand-coddiwomple/), [The 54-40 Rally](https://the54-40.com/), [PNW Grand Tour](https://pnwgrandtour.com/), and the [Iron Butt Rally](https://www.ironbuttrally.com/). I am a member of the [Iron Butt Association](https://ironbutt.com/).
+- **Rallying:** I am a member of the [Iron Butt Association](https://ironbutt.com/) and also participate in long-distance motorcycle rallies including but not limited to [Grand Coddiwomple](https://bmwmoa.org/ride-inspired/grand-coddiwomple/), [The 54-40 Rally](https://the54-40.com/), [PNW Grand Tour](https://pnwgrandtour.com/), and the [Iron Butt Rally](https://www.ironbuttrally.com/).
+- **Light Shows** While we have hung up our lights, for many years the family and I produced wonderful [Halloween](https://www.youtube.com/watch?v=BPH5dPhj1iA&list=PLkTodqYgeyoTEtpjfp3Uol8uwNOiwSoO0&pp=8AUBsAgC) & [Christmas](https://www.youtube.com/watch?v=wQ_hOK2oFPk&list=PLkTodqYgeyoTSGzIF8W8qV5S9hibEhm-M&pp=8AUBsAgC) light shows and haunted houses that were free to the public.
