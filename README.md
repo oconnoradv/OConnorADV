@@ -1,51 +1,64 @@
-I enjoy working with open-source lab projects to learn new things or help around my home, mostly relating to media service optimization, photo library management. Lately, I have also been tinkering with some WordPress plugins that I hope others will find useful.
+# Brian O'Connor
 
-I spend most of my free time riding motorcycles, scuba diving, and spending time with my family; check out [www.oconnoradv.com](https://www.oconnoradv.com) for photos on these topics.
+Building open-source WordPress and Emby plugins for media libraries, photo management, and rally events is one of my hobbies. With help from GitHub Copilot, I enjoy turning ideas from my home lab and personal interests into tools that other people can use.
 
-### SCUBA
-* **PADI Dive Master** - since 2017 - actively helping teach classes in Edmonds, WA, USA
-* **SDI Dive Master** - since 2020 - not actively working with instructors for this standard
-* Recreational diver - since 1992 (NASDS) and opted to recertify and retake all my recreational classes via PADI in 2011
-* Certifications: OW, AOW, Night, UW Photography, Search & Recovery, Rescue, Deep, DPV, Dry Suit, Altitude, Nitrox, O2 Provider, AED/First Aid, Master Diver, and Dive Master (PADI & SDI).
+Away from the keyboard, I ride motorcycles, teach scuba diving, and spend time with my family. Visit [OConnorADV.com](https://www.oconnoradv.com) for photos and stories from those adventures.
 
-### Motorcycling
-* My current ride is a **2015 BMW r1200GS** with more than 100K blissful miles. The bike is fully farkled _(functional sparkle)_ with auxiliary lights, primary GPS (GPS, traffic, and Music), CarPlay GPS (backup GPS, Music, and weather), [FLIR + display](https://www.youtube.com/watch?v=oUiN2g4DIo8) (detects animals at night), 3-gallon hydration unit, and 5-gallon auxiliary fuel cell. I even modded the BMW logos on the side of the bike so that they have a blue running light that toggles between [blue/yellow when the blinkers](https://www.ebay.com/itm/153678441451?itmmeta=01M52NS73NJ5YWKBM9GE1YZB2G&hash=item23c7f2ebeb:g:2-sAAeSwZxJo8I0s) are activated.
-* Often scoot around the local forest service roads for weekend motorcycle camping or create memorable street adventures throughout the continental US and Canada.
-* Periodically participate in long-distance competitive rallies such as the [Iron Butt Rally](https://www.ironbuttrally.com/)
-* Previous bikes: Honda 80, Yamaha 175 Enduro, Honda 750 Ace, Honda 1100, Honda VFR800 (a.k.a Interceptor), BMW 800GS, BMW 800GS ADV, and BMW r1200GS (current ride)
+## Featured projects
 
-# Projects
+| Project | What it does | Platform |
+|---|---|---|
+| [Emby Immich](https://github.com/oconnoradv/EmbyImmich) | Adds selected Immich albums to Emby as read-only media repositories | C#, Emby |
+| [Emby TuneIn](https://github.com/MediaBrowser/TuneIn) | Contributor to this Emby internet radio plugin | C#, Emby |
+| [RallyQuest Engine](https://github.com/oconnoradv/RallyQuestEngine) | Manages rally events, participants, equipment, and scoring | WordPress, PHP |
+| [Emby TuneIn Art Pack Creator](https://github.com/oconnoradv/EmbyTuneInArt) | Generates navigation artwork for Emby TuneIn music and audio categories | PowerShell |
+| [SpotwallaGallery](https://github.com/oconnoradv/SpotwallaGallary) | Embeds and groups Spotwalla rides on WordPress pages | WordPress, PHP |
 
-### Emby Immich Plugin
-<p align="left">
-  <a href="https://github.com/oconnoradv/EmbyImmich"><img src="https://github.com/oconnoradv/EmbyImmich/blob/main/docs/images/EmbyImmichHeader.svg" width=30%></p>
-</p>
-My EmbyImmich plugin lets an Emby administrator configure a streaming repository, an exported repository, or both from an existing Immich library. The repositories can be comprised of one or more Immich Albums. The plugin lets you schedule periodic refreshes and provides robust troubleshooting and error handling. As with my other plugins, users can submit issues directly to my GitHub repository via the administrative control panel rather than manually submitting them via GitHub. This plugin is NOT a replacement for Immich client applications; it is an additional method to expose read-only albums via Emby without giving anyone direct access to your Immich server.
+### Emby Immich
 
-### Emby TuneIn Plugin
-<p align="left">
-  <a href="https://github.com/oconnoradv/EmbyTuneIn/tree/oconnoradv-tunein-post-pr9-refresh"><img src="https://github.com/oconnoradv/EmbyTuneIn/raw/main/docs/images/control-panel-header.gif" width=30%></a>
-</p>
-EmbyTuneIn adds an internet radio audio channel, powered by TuneIn, to Emby. I am enhancing the plugin with a highly configurable administrative control panel that lets users refresh individual audio categories, optimizes refresh speeds, closes some security risks, and eliminates nuanced issues such as pre-roll/mid-roll audio drops when adverts transition on TuneIn Free accounts. I also added custom library navigational artwork that users can customize using my EmbyTuneIn Art Pack Generator (see its' description below). Special thanks to Sibasiach, a fellow TuneIn fan from Switzerland, for feature recommendations and helping test many platforms and scenarios.
-  
+<a href="https://github.com/oconnoradv/EmbyImmich"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyImmich/main/docs/images/EmbyImmichHeader.svg" width="20%" alt="Emby Immich"></a>
+
+Emby Immich lets an Emby administrator add one or more Immich albums to Emby through streaming or exported repositories. It supports scheduled refreshes and includes troubleshooting and error reporting directly within the plugin.
+
+It does not replace the Immich client applications. It provides read-only access to selected albums through Emby without exposing the Immich server directly.
+
+### Emby TuneIn
+
+<a href="https://github.com/MediaBrowser/TuneIn"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneIn/main/docs/images/control-panel-header.gif" width="20%" alt="Emby TuneIn"></a>
+
+I contribute to [Emby TuneIn](https://github.com/MediaBrowser/TuneIn), an Emby plugin that adds internet radio channels powered by TuneIn. My contributions include work on the administrative interface, category refresh controls, refresh performance, security, and handling for audio transitions on TuneIn Free accounts.
+
+I maintain a [personal fork](https://github.com/oconnoradv/EmbyTuneIn) and developed custom Emby navigation artwork through the [Emby TuneIn Art Pack Creator](https://github.com/oconnoradv/EmbyTuneInArt).
+
 ### RallyQuest Engine
-<p align="left">
-  <a href="https://github.com/oconnoradv/RallyQuestEngine"><img src="https://github.com/oconnoradv/RallyQuestEngine/raw/main/rally-quest-engine/assets/rqe-header.svg" alt="A Competitive Scavenger Hunt Rally Management Engine for Motorcyclists, Bicyclists, Geocacher, or Horseback participants" width="30%"></a>
-</p>
-A WordPress plugin to manage high-quality scavenger-hunt style rallies supporting Motorcyclists, Bicyclists, Geocacher, or Horseback riders. The plugin includes administrator assignments, equipment catalog, participant records, event configuration, event enrollment, and near-real-time scoreboard. Requires WordPress 6.2+, PHP 7.4+, and MySQL 8.0+ or MariaDB 10.6+ with InnoDB. Licensed under the GNU General Public License v3 or later (see [LICENSE](LICENSE)).
 
-I welcome contributors to improve the plugin.
+<a href="https://github.com/oconnoradv/RallyQuestEngine"><img src="https://raw.githubusercontent.com/oconnoradv/RallyQuestEngine/main/rally-quest-engine/assets/rqe-header.svg" width="20%" alt="RallyQuest Engine"></a>
 
-### EmbyTuneIn Art Pack Creator
-<p align="left">
-  <a href="https://github.com/oconnoradv/EmbyTuneInArt"><img src="https://github.com/oconnoradv/EmbyTuneInArt/blob/main/docs/embytuneinart-banner.png" width=30%></a>
-</p>
-I needed a bunch of images for Emby to utilize for the various Music genres that come in from TuneIn but the publicly available versions from TuneIn are not the desired dimention nor the look I wanted inside my personal library navigation, so I created this repo which will help others generate their own as well.
+RallyQuest Engine is a WordPress plugin for scavenger-hunt style rallies for motorcyclists, bicyclists, geocachers, and horseback riders. It manages administrator assignments, equipment, participants, event enrollment, and near-real-time scoring.
 
-### Gallery for SpotwWalla (a.k.a. SpotwallaGallery)
-<p align="left">
-  <a href="https://github.com/oconnoradv/SpotwallaGallary/tree/main"><img src="https://github.com/oconnoradv/SpotwallaGallary/raw/main/.wordpress-org/banner-animated.svg" alt="Gallery for Spotwalla" width="30%"></a>
-</p>
+**Requirements:** WordPress 6.2+, PHP 7.4+, and MySQL 8.0+ or MariaDB 10.6+ with InnoDB  
+**License:** GNU General Public License v3 or later
 
-I wanted an easier way to display my motorcycle GPS tracks on my website, so I vibe-coded a WordPress plugin called '[SpotwallaGallery](https://github.com/oconnoradv/SpotwallaGallary)' that lets you link to Spotwalla Trips, Tracks, and Retrospectives and embed them on any other WordPress page as an object ID. You can also bundle them into a Gallery of similar rides.
->**Disclaimer**: Gallery for SpotWalla is an independent project. It is not affiliated with, endorsed by, sponsored by, or approved by SpotWalla or the SpotWalla team. SpotWalla is a trademark of its respective owner and is used here only to describe compatibility. Direct questions about the plugin to this project, not to SpotWalla.
+Contributions are welcome.
+
+### Emby TuneIn Art Pack Creator
+
+<a href="https://github.com/oconnoradv/EmbyTuneInArt"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneInArt/main/docs/embytuneinart-banner.png" width="20%" alt="Emby TuneIn Art Pack Creator"></a>
+
+This tool creates Emby navigation artwork for TuneIn music and audio categories. It makes it easier to generate consistent images that fit the look of a personal Emby library.
+
+### SpotwallaGallery
+
+<a href="https://github.com/oconnoradv/SpotwallaGallary"><img src="https://raw.githubusercontent.com/oconnoradv/SpotwallaGallary/main/.wordpress-org/banner-animated.svg" width="20%" alt="SpotwallaGallery"></a>
+
+SpotwallaGallery makes it easier to display Spotwalla GPS tracks on a WordPress site. It lets riders embed trips, tracks, and retrospectives by object ID and group similar rides into a gallery.
+
+> **Disclaimer:** Gallery for Spotwalla is an independent project. It is not affiliated with, endorsed by, sponsored by, or approved by Spotwalla or the Spotwalla team. Spotwalla is a trademark of its respective owner. Direct questions about this plugin to the SpotwallaGallery repository, not to Spotwalla.
+
+## Outside the code
+
+For photos and stories from these interests, visit [OConnorADV.com](https://www.oconnoradv.com).
+
+- **Scuba diving:** [PADI](https://www.padi.com/us/en) Dive Master since 2017 and [SDI](https://www.tdisdi.com/sdi/) Dive Master since 2020. I currently help teach PADI classes in Edmonds, Washington.
+- **Motorcycling:** I ride a 2015 BMW R1200GS with more than 100,000 miles. I modify and install its auxiliary lighting, GPS and CarPlay navigation, thermal imaging, hydration, and auxiliary fuel systems myself.
+- **Rallying:** I participate in long-distance motorcycle rallies including [Grand Coddiwomple](https://bmwmoa.org/ride-inspired/grand-coddiwomple/), [The 54-40 Rally](https://the54-40.com/), [PNW Grand Tour](https://pnwgrandtour.com/), and the [Iron Butt Rally](https://www.ironbuttrally.com/). I am a member of the [Iron Butt Association](https://ironbutt.com/).
