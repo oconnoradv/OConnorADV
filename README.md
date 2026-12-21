@@ -16,23 +16,27 @@ Away from the keyboard, I ride motorcycles, teach scuba diving, and spend time w
 
 ### Emby Immich
 
-<a href="https://github.com/oconnoradv/EmbyImmich"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyImmich/main/docs/images/EmbyImmichHeader.svg" width="20%" alt="Emby Immich"></a>
+<a href="https://github.com/oconnoradv/EmbyImmich"><img align="right" src="https://raw.githubusercontent.com/oconnoradv/EmbyImmich/main/docs/images/EmbyImmichHeader.svg" width="30%" alt="Emby Immich"></a>
 
 Emby Immich lets an Emby administrator add one or more Immich albums to Emby through streaming or exported repositories. It supports scheduled refreshes and includes troubleshooting and error reporting directly within the plugin.
 
 It does not replace the Immich client applications. It provides read-only access to selected albums through Emby without exposing the Immich server directly.
 
+<br clear="right">
+
 ### Emby TuneIn
 
-<a href="https://github.com/MediaBrowser/TuneIn"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneIn/main/docs/images/control-panel-header.gif" width="20%" alt="Emby TuneIn"></a>
+<a href="https://github.com/MediaBrowser/TuneIn"><img align="right" src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneIn/main/docs/images/control-panel-header.gif" width="30%" alt="Emby TuneIn"></a>
 
 I contribute to [Emby TuneIn](https://github.com/MediaBrowser/TuneIn), an Emby plugin that adds internet radio channels powered by TuneIn. My contributions include work on the administrative interface, category refresh controls, refresh performance, security, and handling for audio transitions on TuneIn Free accounts.
 
 I maintain a [personal fork](https://github.com/oconnoradv/EmbyTuneIn) and developed custom Emby navigation artwork through the [Emby TuneIn Art Pack Creator](https://github.com/oconnoradv/EmbyTuneInArt).
 
+<br clear="right">
+
 ### RallyQuest Engine
 
-<a href="https://github.com/oconnoradv/RallyQuestEngine"><img src="https://raw.githubusercontent.com/oconnoradv/RallyQuestEngine/main/rally-quest-engine/assets/rqe-header.svg" width="20%" alt="RallyQuest Engine"></a>
+<a href="https://github.com/oconnoradv/RallyQuestEngine"><img align="right" src="https://raw.githubusercontent.com/oconnoradv/RallyQuestEngine/main/rally-quest-engine/assets/rqe-header.svg" width="30%" alt="RallyQuest Engine"></a>
 
 RallyQuest Engine is a WordPress plugin for scavenger-hunt style rallies for motorcyclists, bicyclists, geocachers, and horseback riders. It manages administrator assignments, equipment, participants, event enrollment, and near-real-time scoring.
 
@@ -41,19 +45,23 @@ RallyQuest Engine is a WordPress plugin for scavenger-hunt style rallies for mot
 
 Contributions are welcome.
 
+<br clear="right">
+
 ### Emby TuneIn Art Pack Creator
 
-<a href="https://github.com/oconnoradv/EmbyTuneInArt"><img src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneInArt/main/docs/embytuneinart-banner.png" width="20%" alt="Emby TuneIn Art Pack Creator"></a>
+<a href="https://github.com/oconnoradv/EmbyTuneInArt"><img align="right" src="https://raw.githubusercontent.com/oconnoradv/EmbyTuneInArt/main/docs/embytuneinart-banner.png" width="30%" alt="Emby TuneIn Art Pack Creator"></a>
 
 This tool creates Emby navigation artwork for TuneIn music and audio categories. It makes it easier to generate consistent images that fit the look of a personal Emby library.
 
+<br clear="right">
+
 ### SpotwallaGallery
 
-<a href="https://github.com/oconnoradv/SpotwallaGallary"><img src="https://raw.githubusercontent.com/oconnoradv/SpotwallaGallary/main/.wordpress-org/banner-animated.svg" width="20%" alt="SpotwallaGallery"></a>
+<a href="https://github.com/oconnoradv/SpotwallaGallary"><img align="right" src="https://raw.githubusercontent.com/oconnoradv/SpotwallaGallary/main/.wordpress-org/banner-animated.svg" width="30%" alt="SpotwallaGallery"></a>
 
 SpotwallaGallery makes it easier to display Spotwalla GPS tracks on a WordPress site. It lets riders embed trips, tracks, and retrospectives by object ID and group similar rides into a gallery.
 
-> **Disclaimer:** Gallery for Spotwalla is an independent project. It is not affiliated with, endorsed by, sponsored by, or approved by Spotwalla or the Spotwalla team. Spotwalla is a trademark of its respective owner. Direct questions about this plugin to the SpotwallaGallery repository, not to Spotwalla.
+<br clear="right">
 
 ## Outside the code
 
